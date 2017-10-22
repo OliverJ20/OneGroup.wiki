@@ -1,17 +1,17 @@
 # Usage
 ## By Category
-###General Server Status
+### General Server Status
 **Page: Home -**
  OneGroup allows for a system administrator to monitor the current active traffic within their network, including the Network and Routing activity for each client.
  
-The type of Network Activity status of each client that a system administrator can monitor, includes; 
+The type of Network Activity status of each client that a system administrator can monitor includes; 
 * Name, 
 * Address, 
 * Bytes Received, 
 * Bytes Sent, 
 * Connection Time.
 
-The type of Routing Activity status of each client that a system administrator can monitor, includes; 
+The type of Routing Activity status of each client that a system administrator can monitor includes; 
 * Name, 
 * Virtual Address, 
 * Real Address, 
