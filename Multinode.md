@@ -32,7 +32,7 @@ The following terminology will be used to describe multinode throughout the rest
 
 ### Architecture
 
-A multinode system contains a single master node and at least one slave node. Each node has it's own instance of OneGroup running on it. Nodes communicate with each other via HTTP (or HTTPS if enabled). Only a master node knows the location of the other nodes. The locations of the slave nodes are passed to the master node via their configuration file (see [configuration](https://github.com/OliverJ20/OneGroup/wiki/Configuration) for details). When an action is made on the master node, OneGroup will automatically determine which node the action needs to be performed on.
+A multinode system contains a single master node and at least one slave node. Each node has it's own instance of OneGroup running on it. Nodes communicate with each other via HTTP (or HTTPS if enabled). Only a master node knows the location of the other nodes. The locations of the slave nodes are passed to the master node via their configuration file (see [configuration](https://github.com/OliverJ20/OneGroup/wiki/Configuration#multinode-config) for details). When an action is made on the master node, OneGroup will automatically determine which node the action needs to be performed on.
 
 The master node contains a master database of all user and group information across all nodes. This means that slave nodes are naive to their own user an group populations. Each individual node maintains their own firewall rules to allow for node specific rules if required. 
 
@@ -48,7 +48,7 @@ Setting up a multinode system is as simple as installing OneGroup on all nodes i
 3. List all the slave nodes in node_locations
 ```
 
-Once the configuration has been applied, actions that are node specific will either allow administrators to select a node or display the node an action will be carried out on. See [configuration](https://github.com/OliverJ20/OneGroup/wiki/Configuration#Multinode) for more details applying the multinode configuration. 
+Once the configuration has been applied, actions that are node specific will either allow administrators to select a node or display the node an action will be carried out on. See [configuration](https://github.com/OliverJ20/OneGroup/wiki/Configuration#multinode-config) for more details applying the multinode configuration. 
 
 
 ### User Management
