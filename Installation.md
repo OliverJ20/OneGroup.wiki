@@ -11,6 +11,7 @@
 - `APScheduler`
 - `PyGal`
 - `Requests`
+- `iptables`
 
 ## Installation
 Installation is done using python's pip package manager from source
