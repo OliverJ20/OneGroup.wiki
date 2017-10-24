@@ -39,7 +39,7 @@ _None_ users cannot login to OneGroup and do not provide an email address. This 
 
 ### Key Management
 
-OneGroup stores the client's entire key/certificate pair in the OpenVPN key folder. A copy of the client's configuration (and therefore their client key and certificate pair) is stored in `/usr/local/onegroup/keys/` for easy access by OneGroup. **This is inherently insecure.** Extra effort by system administrators should be taken to secure the machine the 
+OneGroup stores the client's entire key/certificate pair in the OpenVPN key folder. A copy of the client's configuration (and therefore their client key and certificate pair) is stored in `/usr/local/onegroup/keys/` for easy access by OneGroup. **This is inherently insecure.** Extra effort by system administrators should be taken to secure the  
 OneGroup machine to limit the risk. 
 
 This isn't aided by the fact that there is no option to run OneGroup with non root privileges. It would not take much editing of the source and additional filesystem permissions to do however. All that would need to be done is to [run the service as a non root user](https://www.freedesktop.org/software/systemd/man/systemd.exec.html) and set read and write access to `/usr/local/onegroup/` and to the OpenVPN directories specified in the [configuration](https://github.com/OliverJ20/OneGroup/wiki/Configuration#openvpn-config). 
