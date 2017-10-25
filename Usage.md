@@ -5,17 +5,17 @@
  OneGroup allows for a system administrator to monitor the current active traffic within their network, including the Network and Routing activity for each client.
  
 The type of Network Activity status of each client that a system administrator can monitor includes; 
-* Name, 
-* Address, 
-* Bytes Received, 
-* Bytes Sent, 
-* Connection Time.
+* Name 
+* Address 
+* Bytes Received
+* Bytes Sent
+* Connection Time
 
 The type of Routing Activity status of each client that a system administrator can monitor includes; 
-* Name, 
-* Virtual Address, 
-* Real Address, 
-* Last Reference.
+* Name 
+* Virtual Address 
+* Real Address 
+* Last Reference
 
 A system administrator is also able to preview the last 10 recorded activities in the log from within the Home page.
 
@@ -39,17 +39,31 @@ From within the corresponding table, a system administrator is able to adjust ex
 
 ### Users Management
 **Page: Users -**
- OneGroup allows for a system administrator to actively manage and create users and groups as well as handle current user requests. Adding a user will allow an administrator to grant access to the VPN.
+ OneGroup allows for a system administrator to actively manage and create users and groups as well as handle current user requests. Adding a user will allow an administrator to grant access to the VPN in various way to the user. 
 
 * Users.
 
 The user information table consists of each User's;
-* Name, 
-* Address,
-* Authentication Type, 
-* Connection Type,
-* Group, 
-* Expiry Date. 
+* Name 
+* Address
+* Authentication Type 
+* Connection Type
+* Group 
+* Expiry Date 
+
+There are three types of users a system administrator can create
+* Username and Password User
+* Email User
+* NULL User
+
+**Username and Password User -**
+  These users created by the system administrator will receive an email from the provided email address specified by the system administrator, in the email the users will be provided with a username and generated password for them to login in to the platform and access the VPN.
+
+**Email User -**
+  These users created by the system administrator will receive an email from the provided email address specified by the system administrator, however they will only receive their keys and certificates to download and no login information or account to the platform.
+
+**NULL Users -**
+  These users created by the system administrator will receive nothing, they will be added to the user page to be viewed but no email with any login information or downloadable keys will be sent.  
 
 A system administrator is also able to edit or delete the user information, as well as download the corresponding user keys. 
 
